@@ -1,0 +1,22 @@
+[galaxy]
+line = "telecom" # telecom, unicom, mobile
+broker = "1010"
+user = ""
+password = ""
+appid = ""
+auth = ""
+
+[limits]
+# Local safety settings in seconds. Confirm with the broker.
+query_interval = 1.1
+trade_interval = 2
+max_age = 30
+timeout = 90
+
+# Enable only after confirming the windows and per-contract fee with Galaxy.
+# [exercise.SSE]
+# windows = [["HH:MM:SS", "HH:MM:SS"]]
+# fee = 0.0
+# [exercise.SZSE]
+# windows = [["HH:MM:SS", "HH:MM:SS"]]
+# fee = 0.0

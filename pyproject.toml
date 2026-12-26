@@ -1,0 +1,26 @@
+[project]
+name = "sopt"
+version = "0.1.0"
+requires-python = "==3.13.*"
+dependencies = ["vnpy==4.6.0", "vnpy-sopt==3.7.5.2+cp"]
+
+[project.scripts]
+sopt = "sopt.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.9,<0.15"]
+build-backend = "uv_build"
+
+[tool.uv]
+environments = ["sys_platform == 'win32' and platform_machine == 'AMD64'"]
+
+[tool.uv.sources]
+vnpy-sopt = { path = "../vnpy_sopt/dist/vnpy_sopt-3.7.5.2+cp-cp313-cp313-win_amd64.whl" }
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.poe.tasks]
+test = "uv run --locked pytest -q"
+check = "uv run --locked sopt check"
+refresh-cp = "uv lock --upgrade-package vnpy-sopt --refresh-package vnpy-sopt"
