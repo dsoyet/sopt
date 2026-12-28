@@ -1,5 +1,5 @@
 [galaxy]
-line = "telecom" # telecom, unicom, mobile
+line = "mobile" # telecom, unicom, mobile
 broker = "1010"
 user = ""
 password = ""

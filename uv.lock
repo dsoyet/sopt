@@ -488,7 +488,7 @@ dependencies = [
     { name = "vnpy" },
 ]
 wheels = [
-    { filename = "vnpy_sopt-3.7.5.2+cp-cp313-cp313-win_amd64.whl", hash = "sha256:c8129d4ec3f11b160a9a5c69abbf3d47c2c3134bb4a18e030a6660990b553fe4" },
+    { filename = "vnpy_sopt-3.7.5.2+cp-cp313-cp313-win_amd64.whl", hash = "sha256:2e15944d6256d46ecc8ad468294b32b0d274f8953c5b56c9fccc80e061a791d6" },
 ]
 
 [package.metadata]

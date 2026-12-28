@@ -26,7 +26,7 @@ def test_environment():
         settings(cfg)
     g = cfg["galaxy"]
     g.update(user="1234", password="test", auth="code", appid="appid")
-    assert settings(cfg)["交易服务器"] == "101.230.119.217:53205"
+    assert settings(cfg)["交易服务器"] == "183.195.153.221:53205"
     g.update(line="127.0.0.1")
     with pytest.raises(KeyError):
         settings(cfg)
